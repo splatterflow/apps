@@ -86,6 +86,27 @@
         "description": "Something to say when a conversation stalls. Hundreds of icebreakers and conversation threads for dates, dinners, and new friends — all on-device.",
         "privacy": "Thaw/privacy-policy.html"
       }
+    },
+    {
+      "id": "slowdrip",
+      "bundleId": "com.splatterflow.slowdrip",
+      "appStoreId": "6839618249",
+      "name": "Slow Drip",
+      "tagline": "See your caffeine now, and when you can sleep",
+      "iconURL": "https://raw.githubusercontent.com/splatterflow/apps/main/cross-promo/icons/slowdrip.png",
+      "urlScheme": "slowdrip",
+      "weight": 10,
+      "active": false,
+      "countries": null,
+      "minIOS": "17.0",
+      "platforms": [
+        "ios"
+      ],
+      "web": {
+        "name": "Slow Drip",
+        "description": "See how much caffeine is still in your body and when you will be clear to sleep. Log coffee, tea and energy drinks in one tap — your log stays on your iPhone.",
+        "privacy": "SlowDrip/privacy-policy.html"
+      }
     }
   ]
 }
