@@ -58,7 +58,8 @@
       "minIOS": "16.0",
       "platforms": [
         "ios",
-        "mac"
+        "mac",
+        "web"
       ],
       "web": {
         "name": "JobSnail",
